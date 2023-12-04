@@ -10,7 +10,8 @@ There is a sentence 'In a conda env with PyTorch / CUDA available clone and down
 - how to activate conda env? 
 Activate conda using conda activate or source ~/miniconda3/bin/activate. 
 
+#### my conda venv name is conda_env
 
-#### Installation of PyTorch 
+#### Installation of PyTorch and CUDA in conda virtual environment
 https://www.cherryservers.com/blog/how-to-install-pytorch-ubuntu
 
