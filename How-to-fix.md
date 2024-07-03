@@ -34,3 +34,8 @@ pip install -U cffi
 
 
 ***
+
+### ERROR 4 : CUDA OUT of memory
+
+Solution : https://github.com/huggingface/transformers/issues/26203
+
