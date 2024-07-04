@@ -1,3 +1,22 @@
+### Machine I rent 
+
+Instance I used : 
+
+1 X A10 (24GB)
+
+30 CPU cores
+
+205.4 GB RAM
+
+1.5 TB SSD
+
+$0.75/hr
+
+
+***
+
+### Error I got 
+
 `ubuntu@138-2-225-200:~$ python llama_fine_tuning_in_memory.py`
 `2024-07-04 21:22:18.736996: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.`
 `2024-07-04 21:22:18.779125: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.`
