@@ -1,3 +1,13 @@
+All errors were fixed by setting up correct Conda Environment. 
+
+Make sure PyCharm project environment with correct Conda Environment. 
+
+Then, install all python library in correct conda environment. 
+
+
+***
+
+
 ### Error 1 : 
 AssertionError: Torch not compiled with CUDA enabled
 
