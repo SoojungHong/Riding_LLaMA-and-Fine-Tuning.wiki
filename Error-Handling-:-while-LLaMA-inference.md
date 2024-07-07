@@ -15,3 +15,6 @@ See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
 
 ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 3724) of binary: /home/soojung/anaconda3/envs/conda_env/bin/python
 ```
+
+
+### Error : ValueError: Converting into 4-bit or 8-bit weights from tf/flax weights is currently not supported, please make sure the weights are in PyTorch format.
