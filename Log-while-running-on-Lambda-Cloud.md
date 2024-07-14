@@ -1,5 +1,7 @@
 ### Machine I rent 
 
+### For first experiment 
+
 Instance I used : 
 
 1 X A10 (24GB)
@@ -55,3 +57,9 @@ $0.75/hr
     `raise ValueError(`
 `ValueError: Some modules are dispatched on the CPU or the disk. Make sure you have enough GPU RAM to fit the quantized model. If you want to dispatch the model on the CPU or the disk while keeping these modules in 32-bit, you need to set `load_in_8bit_fp32_cpu_offload=True` and pass a custom `device_map` to `from_pretrained`. Check https://huggingface.co/docs/transformers/main/en/main_classes/quantization#offload-between-cpu-and-gpu for more details. `
 `ubuntu@138-2-225-200:~$ `
+
+### The Lambda GPU machine I rent second experiment 
+
+1 X A100 (40 GB SXM4), 30 CPU cores, 205.4 GB RAM 
+
+With this machine, still I have out of memory issue 
