@@ -68,3 +68,8 @@ With this machine, still I have out of memory issue
 ### 3. Third experiment 
 
 1 X H100 (80 GB PCle) - $2.49/hour 
+
+Error : 
+
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 29.25 GiB (GPU 0; 79.11 GiB total capacity; 49.25 GiB already allocated; 8.31 GiB free; 70.21 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+  0%|          | 0/250 [00:02<?, ?it/s]                                                                                                                                                  
