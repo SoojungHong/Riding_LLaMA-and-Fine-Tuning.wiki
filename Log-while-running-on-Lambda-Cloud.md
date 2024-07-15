@@ -80,4 +80,31 @@ torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 29.25 GiB (GP
 8 X A100 (80 GB) $14/hour 
 
 Error : torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 29.25 GiB (GPU 0; 79.15 GiB total capacity; 47.66 GiB already allocated; 28.82 GiB free; 49.01 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+
+
+Then fixed with following setting : 
+python -m torch.distributed.launch --nproc_per_node=4 train.py <train args>
+
+But I had this error : 
+ValueError: You can't train a model that has been loaded in 8-bit precision on a different device than the one you're training on. Make sure you loaded the model on the correct device using for example `device_map={'':torch.cuda.current_device()}` or `device_map={'':torch.xpu.current_device()}`
+WARNING:torch.distributed.elastic.multiprocessing.api:Sending process 12624 closing signal SIGTERM
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 1 (pid: 12625) of binary: /usr/bin/python
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/usr/lib/python3/dist-packages/torch/distributed/launch.py", line 196, in <module>
+    main()
+  File "/usr/lib/python3/dist-packages/torch/distributed/launch.py", line 192, in main
+    launch(args)
+  File "/usr/lib/python3/dist-packages/torch/distributed/launch.py", line 177, in launch
+    run(args)
+  File "/usr/lib/python3/dist-packages/torch/distributed/run.py", line 785, in run
+    elastic_launch(
+  File "/usr/lib/python3/dist-packages/torch/distributed/launcher/api.py", line 132, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/usr/lib/python3/dist-packages/torch/distributed/launcher/api.py", line 248, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
  
